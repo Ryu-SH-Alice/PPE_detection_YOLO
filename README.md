@@ -71,7 +71,7 @@
 - mAP50-95: 0.842
 
 #### 2) confusion_matrix
-<img width="700" height="2250" alt="Image" src="https://github.com/user-attachments/assets/eacd5379-89e8-44e2-b8a1-68ad5d455066" />
+<img width="700" height="700" alt="Image" src="https://github.com/user-attachments/assets/eacd5379-89e8-44e2-b8a1-68ad5d455066" />
 
 - person 0.97
 - helmet 0.96
